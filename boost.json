@@ -1,0 +1,20 @@
+{
+    "agents": [
+        "cursor",
+        "claude_code",
+        "gemini",
+        "codex",
+        "copilot",
+        "opencode"
+    ],
+    "guidelines": true,
+    "mcp": true,
+    "nightwatch_mcp": false,
+    "sail": false,
+    "skills": [
+        "laravel-best-practices",
+        "pest-testing",
+        "inertia-vue-development",
+        "tailwindcss-development"
+    ]
+}
